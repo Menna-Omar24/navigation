@@ -1,16 +1,20 @@
-# basic_navigation_app_ui_design
+# Basic Navigation App UI Design
 
-A new Flutter project.
+A simple Flutter UI project demonstrating basic navigation between two screens:
+- **Main Screen:** Displays a list of items
+- **Detail Screen:** Shows basic information about the selected item
 
-## Getting Started
+This project focuses on clean UI layout and smooth navigation, with no backend or complex logic.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Demo Video
+https://youtube.com/shorts/aNVfEu4g-fw
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ▶️ Getting Started
+
+```bash
+flutter pub get
+flutter run
